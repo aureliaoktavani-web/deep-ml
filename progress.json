@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:22:21.719Z",
+  "generated_at": "2026-12-06T13:26:24.603Z",
   "items": {
     "problem:4": {
       "kind": "problem",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-12-06T13:22:21.036Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:154": {
+      "kind": "problem",
+      "id": "154",
+      "title": "ExponentialLR Learning Rate Scheduler",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/154",
+      "path": "problems/0154-exponentiallr-learning-rate-scheduler",
+      "first_solved_at": "2026-12-06T13:26:23.685Z",
+      "last_pushed_at": "2026-12-06T13:26:23.685Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
