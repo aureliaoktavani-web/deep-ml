@@ -11,4 +11,3 @@ def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|
         result.append(dot_product)
 
     return result
-    pass
