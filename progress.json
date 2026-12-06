@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:40:09.904Z",
+  "generated_at": "2026-12-06T11:54:05.545Z",
   "items": {
     "problem:4": {
       "kind": "problem",
@@ -143,6 +143,19 @@
       "last_pushed_at": "2026-12-06T11:26:35.199Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:123": {
+      "kind": "problem",
+      "id": "123",
+      "title": "Calculate Computational Efficiency of MoE",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/123",
+      "path": "problems/0123-calculate-computational-efficiency-of-moe",
+      "first_solved_at": "2026-12-06T11:54:04.554Z",
+      "last_pushed_at": "2026-12-06T11:54:04.554Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
